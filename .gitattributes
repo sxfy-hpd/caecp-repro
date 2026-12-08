@@ -1,0 +1,2 @@
+# Keep the archived CSV bytes identical across Windows and Unix checkouts.
+/data/*.csv -text

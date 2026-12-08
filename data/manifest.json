@@ -1,0 +1,54 @@
+[
+  {
+    "id": "cpm",
+    "name": "Cholesky-Parameterized Model",
+    "file": "data/cpm.csv",
+    "source": "MultiCP/data/Numbercase1/Numbercase1.csv",
+    "sha256": "dce4528583e107ddeb24c9a402f99785ee6349e8859016cddc4f894cce3a9750",
+    "rows": 30000,
+    "features": [
+      "x1",
+      "x2",
+      "x3"
+    ],
+    "targets": [
+      "y1",
+      "y2"
+    ]
+  },
+  {
+    "id": "npm",
+    "name": "Nonlinear Perturbation Model",
+    "file": "data/npm.csv",
+    "source": "MultiCP/data/Numbercase2/generated_data_2.csv",
+    "sha256": "1645544dcf036d517de28108c1131335e0d96f00ebdaf5a97775a84c62c95afe",
+    "rows": 30000,
+    "features": [
+      "x1",
+      "x2",
+      "x3",
+      "x4"
+    ],
+    "targets": [
+      "y1",
+      "y2"
+    ]
+  },
+  {
+    "id": "simulation2-legacy",
+    "name": "Historical Simulation2",
+    "file": "data/simulation2-legacy.csv",
+    "source": "MultiCP/data/Simulation2/Simulation2.csv",
+    "sha256": "571c41424be421baa0ab2bbaafc432ec4ae7638529c7446c93238a31378170a4",
+    "rows": 30000,
+    "features": [
+      "x1",
+      "x2",
+      "x3"
+    ],
+    "targets": [
+      "y1",
+      "y2"
+    ]
+  }
+]
