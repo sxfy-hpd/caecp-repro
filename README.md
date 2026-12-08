@@ -1,6 +1,6 @@
 # Conditional Adaptive Ellipsoidal Conformal Prediction
 
-Synthetic experiments for *Conditional Adaptive Ellipsoidal Conformal Prediction for Batch Process Quality Modeling* (IISE Transactions). CAECP-linear uses an affine conditional residual model and alternating optimization. CAECP-nonlinear learns conditional residual moments with a Cholesky precision network. Both use split conformal calibration to construct prediction regions for multiple responses.
+Synthetic experiments for *Conditional Adaptive Ellipsoidal Conformal Prediction for Batch Process Quality Modeling*. CAECP-linear uses an affine conditional residual model and alternating optimization. CAECP-nonlinear learns conditional residual moments with a Cholesky precision network. Both use split conformal calibration to construct prediction regions for multiple responses.
 
 ## Install
 
